@@ -3,7 +3,7 @@
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://placehold.co/1200x300/1a1a2e/FF69B4?text=✦+Mariem+✦&font=montserrat">
 <source media="(prefers-color-scheme: light)" srcset="https://placehold.co/1200x300/EF93C4/FFFFFF?text=✦+Mariem+✦&font=montserrat">
-<img src="https://placehold.co/1200x300/EF93C4/FFFFFF?text=✦+Mariem+✦&font=montserrat" alt="Mariem Banner" width="100%">
+<img src="https://placehold.co/1200x300/EF93C4/FFFFFF?text=✦+Mariem+✦&font=montserrat" alt="" width="100%">
 </picture>
 </div>
 
