@@ -17,11 +17,7 @@ Hey there, I'm <span style="color:#FF69B4;">Mariem</span>
 </h1>
 </div>
 
-<div align="center">
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=FF69B4&center=true&vCenter=true&multiline=false&width=650&height=60&lines=Welcome+to+my+GitHub+profile+✦;Full-Stack+Developer+💻;Open+Source+Enthusiast+🌸;Always+learning+new+things+🚀" alt="Typing SVG" />
-</a>
-</div>
+
 
 <br>
 
@@ -43,9 +39,9 @@ Hey there, I'm <span style="color:#FF69B4;">Mariem</span>
 
 <!-- ══════════════ ABOUT ME — 65% TEXT / 35% IMAGE ══════════════ -->
 <h2 align="center">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Sparkles.png" alt="Sparkles" width="28" />
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Sparkles.png" alt="✨" width="28" />
 About Me
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Sparkles.png" alt="Sparkles" width="28" />
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Sparkles.png" alt="✨" width="28" />
 </h2>
 
 <div align="center">
